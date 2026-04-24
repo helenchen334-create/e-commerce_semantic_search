@@ -1,0 +1,25 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@example.com
+      name: Admin User
+      password: $2b$12$j3wgphPw4Fn4bE9RtnDBj.gNgclslbYkdTqe5.EIB9qkuZ67rA7.W
+    helen:
+      email: helen@example.com
+      name: Helen Chen
+      password: $2b$12$CEpM.fVfNLIcag19JBGacOlOEBNYf7BTQIP/p.4hEkk3DVRhtHVua
+    marty:
+      email: marty@example.com
+      name: Marty Rawle
+      password: $2b$12$.JtC2l.hzoM3OMqDyvldT.z/ks/7F2h4c0c7xkX/5QWPiLKH1lLJa
+    peili:
+      email: peili@example.com
+      name: Peili Zhang
+      password: $2b$12$r8N35mhZV52dZqMFKoZG5ut7dJtiveMZzcoMq/F17B133oHMOJe62
+cookie:
+  name: semantic_search_auth
+  key: supersecret_cookie_key_change_me
+  expiry_days: 7
+preauthorized:
+  emails:
+  - admin@example.com
